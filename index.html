@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Herbert Quijano — Senior SDET / QA Automation Engineer</title>
+<meta name="description" content="Senior SDET / QA Automation Engineer specializing in test automation frameworks, CI/CD, and API testing across healthcare, fintech, and secure communications.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">HQ<span class="logo-dot">.</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section id="top" class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">// senior sdet · qa automation</p>
+      <h1>Herbert Quijano Acuña</h1>
+      <p class="hero-title">Senior QA Automation Engineer / SDET</p>
+      <p class="hero-location">Mérida, Yucatán, MX</p>
+
+      <p class="bio">
+        15+ years across healthcare, fintech, and secure communications, the last 6+
+        spent designing scalable test automation frameworks with Selenium (Java) and
+        Playwright (JavaScript) — UI and API coverage via REST Assured and Postman,
+        wired into Jenkins and GitHub Actions CI/CD. A reusable Page Object Model
+        architecture cut regression cycle time by 70%. Mobile automation on Android/iOS
+        via Appium, backend contract testing, SQL-based data validation, Docker and
+        Selenium Grid infrastructure. Since 2025, running an independent QA Lab —
+        self-hosting a full CI/CD and test infrastructure stack, expanding into AWS, and
+        building working knowledge of AI-assisted and agentic QA workflows (MCP servers,
+        local LLMs, Claude) to speed up test design, log analysis, and defect triage.
+        If a bug can hide in the <span class="bug-word" data-bug="word" tabindex="0" role="button" aria-label="Something looks off in this word">system</span>,
+        I will find it before your users do.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn btn-ghost" href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="skills">
+    <div class="wrap">
+      <h2 class="section-title"><span class="section-num">01</span> Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <ul class="tag-list">
+            <li>Java</li><li>JavaScript / TypeScript</li><li>Python</li><li>C#</li><li>SQL</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Frameworks &amp; Testing</h3>
+          <ul class="tag-list">
+            <li>Selenium</li><li>Playwright</li><li>REST Assured</li><li>TestNG</li><li>Cucumber</li><li>Appium</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Tools &amp; CI/CD</h3>
+          <ul class="tag-list">
+            <li>Jenkins</li><li>Docker</li><li>GitHub Actions</li><li>Postman</li><li>Allure</li><li>SQL Server</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Cloud</h3>
+          <ul class="tag-list">
+            <li>AWS <span class="tag-note">(expanding)</span></li><li>GCP (Workload Identity Federation)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="projects">
+    <div class="wrap">
+      <h2 class="section-title"><span class="section-num">02</span> Projects</h2>
+
+      <div class="project-grid">
+
+        <article class="project-card">
+          <div class="project-media">
+            <img src="assets/ems-broken-on-purpose.png" alt="EMS Automation Playground architecture diagram"
+                 class="project-thumb" data-bug="image"
+                 onerror="this.dataset.failed='true'; this.closest('.project-media').classList.add('img-fallback');">
+            <div class="fallback-content" data-bug="image" tabindex="0" role="button"
+                 aria-label="Image failed to load — click to see the fallback in action">
+              <span class="fallback-icon">🖼️</span>
+              <span class="fallback-text">Image unavailable — fallback rendered</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-head">
+              <h3>EMS Automation Playground</h3>
+              <span class="project-badge" data-bug="misalign">REST&nbsp;API</span>
+            </div>
+            <p>
+              Production-grade REST Assured framework built from scratch against a
+              locally running Employee Management System API. ConfigReader-driven
+              environments, POJOs with Jackson, a Service Object layer, parallel
+              execution via TestNG, and Allure reporting. Full GitHub Actions CI/CD
+              with a Dockerized backend and Workload Identity Federation for GCP —
+              no long-lived cloud keys in the pipeline.
+            </p>
+            <ul class="tag-list small">
+              <li>Java</li><li>REST Assured</li><li>TestNG</li><li>Docker</li><li>GitHub Actions</li><li>Allure</li>
+            </ul>
+            <a class="project-link" href="https://github.com/HerbQuijano/Automation-EMS-Playground" target="_blank" rel="noopener">
+              View on GitHub →
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-body">
+            <div class="project-head">
+              <h3>LocatorBuddy</h3>
+              <span class="project-badge aligned">Chrome Extension</span>
+            </div>
+            <p>
+              Open-source Chrome DevTools extension for QA engineers and SDETs. Pick any
+              element on a page and get instant, ranked locators — CSS, XPath, Playwright
+              (getByRole / getByTestId / locator), and Selenium Java (By.cssSelector) —
+              each flagged for fragility: stable, risky, or brittle. Validates any CSS or
+              XPath locator with live on-page highlighting, and flags when an element sits
+              inside shadow DOM or an iframe. Built so junior QAs stop shipping
+              <code>/html/body/div[3]/div[2]/div/div[2]/div[1]/span[4]</code>.
+            </p>
+            <ul class="tag-list small">
+              <li>JavaScript</li><li>Chrome Extension API</li><li>DevTools Protocol</li>
+            </ul>
+            <a class="project-link" href="https://github.com/HerbQuijano/LocatorBuddy" target="_blank" rel="noopener">
+              View on GitHub →
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2 class="section-title"><span class="section-num">03</span> Contact</h2>
+
+      <div class="contact-panel">
+        <div class="stat-tile" data-bug="tooltip" tabindex="0" role="button"
+             aria-label="Test coverage stat — something here needs a second look">
+          <span class="stat-value">87%</span>
+          <span class="stat-label">Test Coverage</span>
+          <span class="stat-tooltip">Last run: yesterday · 3 known flaky tests</span>
+        </div>
+
+        <div class="contact-links">
+          <a class="contact-link" href="https://www.linkedin.com/in/herbert-quijano-acuna-11838639/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="contact-link" href="mailto:herbert.quijano@gmail.com">Email</a>
+          <a class="contact-link" href="tel:+529993702052">+52 999 370 2052</a>
+          <a class="contact-link" href="https://github.com/HerbQuijano" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; <span id="year"></span> Herbert Quijano. Built with plain HTML, CSS, and JS — no framework, no build step.</p>
+  </div>
+</footer>
+
+<!-- Bug-hunt overlay: crawling bug + counter + toast, injected/positioned by JS -->
+<div id="bug-counter" class="bug-counter" aria-live="polite">🐛 Bugs found: <span id="bug-count">0</span>/5</div>
+<button id="crawler" class="crawler" type="button" aria-label="A bug is crawling on the page — click to squash it" hidden>🐞</button>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="win-modal" class="win-modal" hidden>
+  <div class="win-panel">
+    <button class="win-close" id="win-close" aria-label="Close">×</button>
+    <h3>All 5 bugs found.</h3>
+    <p>That's the kind of attention to detail this résumé represents. Thanks for looking closely.</p>
+    <div class="win-actions">
+      <a class="btn btn-primary" href="assets/resume.pdf" target="_blank" rel="noopener">View Resume</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/herbert-quijano-acuna-11838639/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/bug-hunt.js"></script>
+</body>
+</html>
